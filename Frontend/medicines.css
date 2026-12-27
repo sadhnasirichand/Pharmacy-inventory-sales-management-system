@@ -1,0 +1,138 @@
+.medicine-hero {
+    background: linear-gradient(to right, #FFE9A8, #FFD3C7, #C4F0E4);
+    padding: 60px 0;
+}
+
+.medicine-hero h1 {
+    color: #0B3C49;
+    font-weight: bold;
+}
+
+.medicines-picture {
+    width: 100%;
+    max-width: 430px;
+}
+
+/* ---------- Category buttons ---------- */
+.medicine-section {
+    padding: 50px 0;
+}
+
+.filter-input {
+    position: absolute;
+    opacity: 0;
+}
+
+.filter-buttons {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.filter-buttons label {
+    padding: 10px 20px;
+    margin: 5px;
+    border: 2px solid lightgray;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.filter-buttons label:hover {
+    border-color: #D43F27;
+}
+
+/* The selected button becomes red */
+#show-all:checked ~ .filter-buttons .all-button,
+#show-pain:checked ~ .filter-buttons .pain-button,
+#show-vitamin:checked ~ .filter-buttons .vitamin-button,
+#show-cold:checked ~ .filter-buttons .cold-button,
+#show-digestive:checked ~ .filter-buttons .digestive-button {
+    background-color: #D43F27;
+    color: white;
+}
+
+/* Hide the medicines that are NOT in the selected category */
+#show-pain:checked ~ .medicine-grid .medicine-item:not(.pain),
+#show-vitamin:checked ~ .medicine-grid .medicine-item:not(.vitamin),
+#show-cold:checked ~ .medicine-grid .medicine-item:not(.cold),
+#show-digestive:checked ~ .medicine-grid .medicine-item:not(.digestive) {
+    display: none;
+}
+
+/* ---------- Medicine cards ---------- */
+
+.medicine-item {
+    scroll-margin-top: 110px;
+}
+
+
+.medicine-card {
+    height: 100%;
+    border: 1px solid lightgray;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+
+.medicine-card:hover {
+    transform: translateY(-8px);
+}
+
+.medicine-card-top {
+    padding: 18px;
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.medicine-card-body {
+    padding: 25px;
+}
+
+.medicine-card-body h3 {
+    color: #0B3C49;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+
+.medicine-info {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.stock-bar {
+    height: 7px;
+    background-color: lightgray;
+}
+
+
+.stock-fill {
+    height: 7px;
+    background-color: #0E7C74;
+}
+
+.low-fill {
+    background-color: #D43F27;
+}
+
+.stock-status {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.in-stock {
+    background-color: #D3F3EA;
+    color: #1B5E44;
+}
+
+.low-stock {
+    background-color: #FBE3DD;
+    color: #A03E27;
+}
