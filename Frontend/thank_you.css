@@ -1,0 +1,23 @@
+
+
+.inquiry-hero {
+    background: linear-gradient(to right, #FFE9A8, #FFD3C7, #C4F0E4);
+    padding: 60px 0;
+}
+
+.inquiry-hero h1 {
+    color: #0B3C49;
+    font-weight: bold;
+}
+
+
+.success-icon {
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    margin: 0 auto 20px;
+    background-color: #0E7C74;
+    color: white;
+    font-size: 28px;
+    border-radius: 50%;
+}

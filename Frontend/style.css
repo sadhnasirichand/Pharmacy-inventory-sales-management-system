@@ -1,0 +1,148 @@
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #22332B;
+}
+
+a {
+    color: #0E7C74;
+    text-decoration: none;
+}
+
+.navbar {
+    background-color: white;
+    padding: 14px 0;
+    box-shadow: 0 2px 10px lightgray;
+}
+
+.navbar-brand {
+    color: #0B3C49;
+    font-size: 21px;
+}
+
+.brand-icon {
+    background-color: #0E7C74;
+    color: white;
+    padding: 6px;
+    border-radius: 10px;
+}
+
+.nav-link {
+    margin: 0 10px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #0E7C74;
+    text-decoration: underline;
+}
+
+
+
+.btn-primary {
+    background-color: #D43F27 !important;
+    border-color: #D43F27 !important;
+}
+
+.btn-primary:hover {
+    background-color: #A82D19 !important;
+}
+
+
+.welcome-label {
+    color: #0B3C49;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.emoji {
+    font-size: 64px;
+}
+
+
+.pain-bg {
+    background-color: #FFD6CC;
+    color: #96301B;
+}
+
+.vitamin-bg {
+    background-color: #FFE6A3;
+    color: #744C00;
+}
+
+.cold-bg {
+    background-color: #C9E5FA;
+    color: #1B4F73;
+}
+
+.digestive-bg {
+    background-color: #C5F0DC;
+    color: #0F5A42;
+}
+
+.contact-banner {
+    padding: 60px 0;
+}
+
+
+.contact-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0B3C49;
+    color: white;
+    padding: 45px;
+    border-radius: 20px;
+}
+
+
+.footer {
+    background-color: #0B3C49;
+    color: white;
+    padding: 40px 0 25px;
+}
+
+.footer h3 {
+    font-size: 21px;
+}
+
+.footer a {
+    color: white;
+    margin-right: 15px;
+}
+
+.footer a:hover {
+    color: #FFC145;
+}
+
+.copyright {
+    font-size: 13px;
+}
+
+
+.back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 46px;
+    height: 46px;
+    line-height: 46px;
+    text-align: center;
+    background-color: #D43F27;
+    color: white;
+    border-radius: 50%;
+}
+
+@media (max-width: 576px) {
+    /* Menu goes under the pharmacy name */
+    .navbar .container {
+        flex-wrap: wrap;
+    }
+
+    .nav-link {
+        margin: 0 10px 0 0;
+    }
+    .contact-inner {
+        display: block;
+    }
+}

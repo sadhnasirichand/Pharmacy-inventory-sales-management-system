@@ -1,0 +1,53 @@
+
+.inquiry-hero {
+    background: linear-gradient(to right, #FFE9A8, #FFD3C7, #C4F0E4);
+    padding: 60px 0;
+}
+
+.inquiry-hero h1 {
+    color: #0B3C49;
+    font-weight: bold;
+}
+
+/* ---------- Inquiry form ---------- */
+.inquiry-section {
+    padding: 60px 0;
+}
+
+.inquiry-card {
+    padding: 40px;
+    border: 1px solid lightgray;
+    border-top: 5px solid #0E7C74;
+    border-radius: 20px;
+}
+
+.inquiry-card h2 {
+    color: #0B3C49;
+    font-weight: bold;
+}
+
+.form-label {
+    font-weight: bold;
+}
+
+.form-control {
+    padding: 12px;
+    background-color: #FFF9EC;
+}
+
+
+.form-control:focus {
+    border-color: #0E7C74;
+}
+
+
+.field-hint {
+    display: none;
+    color: #A03E27;
+    font-size: 13px;
+}
+
+
+.form-control:user-invalid + .field-hint {
+    display: block;
+}
