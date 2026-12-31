@@ -30,6 +30,7 @@ The project has three parts:
 ```text
 medicare-pharmacy/
 ├── README.md
+├── Project_Report.docx     # Project report
 ├── database/
 │   └── pharmacy.sql        # Tables, sample data and reports
 ├── python/
@@ -103,9 +104,9 @@ Thank you for shopping!
 
 ## Group Members
 
-| Member | Work done |
-| --- | --- |
-| Suhani | Database connection and medicine catalogue page |
-| Sadhna Sirichand | Database tables, sample data and SQL reports |
-| Simaal | Inventory program and sales chart |
-| Rose Maria | Home, inquiry and thank-you pages |
+| Member | ID | Work done |
+| --- | --- | --- |
+| Suhani | 2612299 | Database connection, medicine catalogue page and thank-you page |
+| Sadhna Sirichand | 2612292 | Database tables, sample data and SQL reports |
+| Simaal | 2612296 | Inventory program and sales chart |
+| Rose Maria | 2612328 | Home and inquiry pages |
